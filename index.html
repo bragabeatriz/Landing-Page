@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coaching de Desenvolvimento Pessoal</title>
+<style>
+body{font-family:Arial;margin:0;padding:0;background:#000;color:#fff;}
+header{background:#111;color:gold;text-align:center;padding:50px 20px;}
+.btn{background:gold;padding:15px 30px;color:#000;font-size:1.2rem;border:none;cursor:pointer;border-radius:8px;animation:pulse 1.5s infinite;}
+.btn:hover{opacity:0.8;}
+@keyframes pulse{0%{transform:scale(1);}50%{transform:scale(1.05);}100%{transform:scale(1);}}
+.section{text-align:center;padding:50px 20px;}
+.price{font-size:2rem;color:gold;margin:20px 0;}
+footer{background:#111;color:gold;text-align:center;padding:20px;}
+.float-whatsapp{position:fixed;bottom:20px;right:20px;background:gold;color:black;padding:15px;border-radius:50%;font-size:1.5rem;cursor:pointer;animation:pulse 2s infinite;}
+</style>
+</head>
+<body>
+<header>
+<h1>Transforme sua Vida com Nosso Curso de Desenvolvimento Pessoal</h1>
+<p>Desenvolva sua melhor versão com técnicas comprovadas.</p>
+<button class="btn" onclick="scrollToOferta()">Quero Começar Agora</button>
+</header>
+
+<section class="section" id="oferta">
+<h2 style="color:gold;">Oferta Exclusiva</h2>
+<p class="price">De <s>R$ 997,00</s> por apenas <strong>R$ 197,00</strong></p>
+<p>Garanta sua vaga AGORA! Oferta termina em breve.</p>
+<h3>🎁 Bônus Exclusivos:</h3>
+<ul style="text-align:left;display:inline-block;">
+<li>Mentoria ao vivo</li>
+<li>PDF completo</li>
+<li>Grupo VIP no WhatsApp</li>
+<li>Garantia incondicional de 7 dias</li>
+</ul>
+<button class="btn">Comprar Agora</button>
+<p id="countdown"></p>
+</section>
+
+<section class="section depoimentos" style="background:#111;border-top:3px solid gold;">
+<h2 style="color:gold;font-size:2.5rem;">Resultados Reais</h2>
+<div style="margin:20px auto;max-width:600px;background:#222;padding:20px;border-radius:10px;border:2px solid gold;">
+<p>⭐️⭐️⭐️⭐️⭐️ "Esse curso mudou minha vida!" – <strong style="color:gold;">Maria S.</strong></p>
+</div>
+<div style="margin:20px auto;max-width:600px;background:#222;padding:20px;border-radius:10px;border:2px solid gold;">
+<p>⭐️⭐️⭐️⭐️⭐️ "Resultados em 2 semanas!" – <strong style="color:gold;">João P.</strong></p>
+</div>
+</section>
+
+<footer>
+<p>© 2025 Coaching de Alta Performance. Todos os direitos reservados.</p>
+</footer>
+
+<div class="float-whatsapp" onclick="window.location.href='https://wa.me/550000000000?text=Quero%20garantir%20minha%20vaga!'">💬</div>
+
+<script>
+function scrollToOferta(){document.getElementById('oferta').scrollIntoView({behavior:'smooth'});}
+const countdown=document.getElementById('countdown');let time=3600;
+setInterval(()=>{const m=Math.floor(time/60);const s=time%60;countdown.textContent=`Oferta expira em: ${m}m ${s}s`;if(time>0)time--;else countdown.textContent='Oferta expirada!';},1000);
+</script>
+</body>
+</html>
